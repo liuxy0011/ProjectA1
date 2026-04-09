@@ -10,7 +10,8 @@
 public class ClassA {
     public static void printMessage() {
         
-		System.out.println("Hello from Class B!");        
+		System.out.println("Hello from Class A!");    
+                System.out.println("Version 1.1");
 
     }
     
